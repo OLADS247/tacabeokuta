@@ -1,0 +1,511 @@
+/* ============================================
+   THE AFRICAN CHURCH — SOLUTION CAMP
+   style.css
+   ============================================ */
+
+:root {
+  --primary: #4f46e5;        /* indigo blue (buttons) */
+  --primary-dark: #3730a3;
+  --ink: #1f2937;
+  --muted: #6b7280;
+  --bg-soft: #f5f6f8;
+  --white: #ffffff;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(17, 24, 39, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--ink);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 12px 32px;
+  border-radius: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.95rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--white);
+  border: 1px solid var(--primary);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+.btn-outline:hover {
+  background: var(--white);
+  color: var(--ink);
+  transform: translateY(-2px);
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--white);
+  box-shadow: 0 2px 12px rgba(17, 24, 39, 0.06);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.brand-logo {
+  width: 42px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-text strong {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.brand-text small {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 2.5px;
+  color: var(--muted);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.88rem;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  width: 24px;
+  height: 2px;
+  background: var(--ink);
+  border-radius: 2px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    linear-gradient(rgba(10, 10, 18, 0.72), rgba(10, 10, 18, 0.78)),
+    url('assets/hero-church.jpg') center / cover no-repeat;
+  color: var(--white);
+}
+
+.hero-content h1 {
+  font-size: clamp(1.8rem, 4.5vw, 3rem);
+  letter-spacing: 2px;
+  line-height: 1.35;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.hero-content h1 span {
+  letter-spacing: 6px;
+  font-size: 0.62em;
+}
+
+.hero-buttons {
+  margin-top: 28px;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ---------- Section titles ---------- */
+.section-title {
+  text-align: center;
+  font-size: 1.7rem;
+  letter-spacing: 1px;
+  margin: 60px 0 40px;
+}
+
+.section-title.left {
+  text-align: left;
+  margin-bottom: 6px;
+}
+
+/* ---------- Leadership ---------- */
+.leadership {
+  padding-bottom: 20px;
+}
+
+.leader-card {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  background: var(--bg-soft);
+  border: 1px solid #e5e7eb;
+  border-radius: var(--radius);
+  padding: 32px 40px;
+  margin-bottom: 32px;
+  box-shadow: var(--shadow);
+}
+
+.leader-card.reverse {
+  flex-direction: row-reverse;
+}
+
+.leader-photo {
+  flex: 0 0 200px;
+}
+
+.leader-photo img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 10px;
+}
+
+.leader-info {
+  flex: 1;
+  text-align: center;
+}
+
+.leader-role {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.92rem;
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+
+.leader-name {
+  font-size: 1.15rem;
+  font-style: italic;
+  font-weight: 700;
+}
+
+/* ---------- About ---------- */
+.about {
+  background: var(--bg-soft);
+  padding: 60px 0;
+  margin-top: 40px;
+}
+
+.about .section-title {
+  margin-top: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.about-text {
+  max-width: 640px;
+  margin: 0 auto 22px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+/* ---------- Mission ---------- */
+.mission {
+  padding: 70px 0;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
+}
+
+.mission-card {
+  background: var(--white);
+  border: 1px solid #e5e7eb;
+  border-top: 3px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 34px 30px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease;
+}
+
+.mission-card:hover {
+  transform: translateY(-6px);
+}
+
+.mission-icon {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--primary);
+  color: var(--primary);
+  border-radius: 50%;
+  margin-bottom: 16px;
+}
+
+.mission-card h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.05rem;
+  margin-bottom: 14px;
+}
+
+.mission-card p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.88rem;
+  color: #374151;
+}
+
+/* ---------- CTA Banner ---------- */
+.cta-banner {
+  background: linear-gradient(120deg, #312e81 0%, #4f46e5 45%, #f59e0b 130%);
+  color: var(--white);
+  text-align: center;
+  padding: 90px 0;
+}
+
+.cta-content h2 {
+  font-size: clamp(1.3rem, 3vw, 1.9rem);
+  margin-bottom: 16px;
+}
+
+.cta-content p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.92rem;
+  opacity: 0.9;
+  margin-bottom: 28px;
+}
+
+/* ---------- Worship ---------- */
+.worship {
+  padding: 70px 0 90px;
+}
+
+.worship-sub {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 34px;
+}
+
+.worship-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+}
+
+.worship-card {
+  background: var(--white);
+  border: 1px solid #e5e7eb;
+  border-top: 3px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 28px 30px;
+  box-shadow: var(--shadow);
+}
+
+.worship-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.book-icon {
+  font-size: 1.3rem;
+}
+
+.day-badge {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.75rem;
+  background: #60a5fa;
+  color: var(--white);
+  padding: 4px 16px;
+  border-radius: 999px;
+}
+
+.worship-card h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.worship-card p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.88rem;
+  color: #374151;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: #111827;
+  color: #d1d5db;
+  padding: 60px 0 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 36px;
+  padding-bottom: 40px;
+}
+
+.site-footer h4 {
+  color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+
+.site-footer p,
+.site-footer a {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.86rem;
+  color: #9ca3af;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.site-footer a:hover {
+  color: var(--white);
+}
+
+.copyright {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.78rem;
+  color: #6b7280;
+  border-top: 1px solid #1f2937;
+  padding: 18px 0;
+}
+
+/* ---------- Scroll reveal ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    flex-direction: column;
+    gap: 0;
+    padding: 10px 0;
+    box-shadow: 0 12px 24px rgba(17, 24, 39, 0.1);
+    display: none;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    text-align: center;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 12px 0;
+  }
+
+  .leader-card,
+  .leader-card.reverse {
+    flex-direction: column;
+    gap: 24px;
+    padding: 28px 22px;
+    text-align: center;
+  }
+
+  .leader-photo {
+    flex: 0 0 auto;
+    width: 180px;
+  }
+}
