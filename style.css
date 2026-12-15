@@ -1,10 +1,10 @@
 /* ============================================
    THE AFRICAN CHURCH — SOLUTION CAMP
-   style.css
+   style.css  (Full Updated Version)
    ============================================ */
 
 :root {
-  --primary: #4f46e5;        /* indigo blue (buttons) */
+  --primary: #4f46e5;
   --primary-dark: #3730a3;
   --ink: #1f2937;
   --muted: #6b7280;
@@ -51,6 +51,7 @@ img {
   text-decoration: none;
   cursor: pointer;
   transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+  border: none;
 }
 
 .btn-primary {
@@ -74,6 +75,12 @@ img {
   background: var(--white);
   color: var(--ink);
   transform: translateY(-2px);
+}
+
+.btn-sm {
+  padding: 10px 22px;
+  font-size: 0.85rem;
+  border-radius: 8px;
 }
 
 /* ---------- Header ---------- */
@@ -139,7 +146,8 @@ img {
   transition: color 0.2s ease;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links a.active {
   color: var(--primary);
 }
 
@@ -159,7 +167,7 @@ img {
   border-radius: 2px;
 }
 
-/* ---------- Hero ---------- */
+/* ---------- Hero (Home) ---------- */
 .hero {
   position: relative;
   min-height: 78vh;
@@ -331,7 +339,7 @@ img {
 
 /* ---------- CTA Banner ---------- */
 .cta-banner {
-  background: linear-gradient(120deg, #312e81 0%, #4f46e5 45%, #f59e0b 130%);
+  background: linear-gradient(120deg, #1e1b4b 0%, #312e81 40%, #4f46e5 70%, #b45309 130%);
   color: var(--white);
   text-align: center;
   padding: 90px 0;
@@ -514,7 +522,6 @@ img {
    BRANCHES PAGE
    ============================================ */
 
-/* ---------- Page hero ---------- */
 .page-hero {
   background: linear-gradient(rgba(10, 10, 18, 0.75), rgba(10, 10, 18, 0.8)),
     url('assets/hero-church.jpg') center / cover no-repeat;
@@ -535,7 +542,6 @@ img {
   opacity: 0.9;
 }
 
-/* ---------- Diocese note ---------- */
 .diocese-note {
   text-align: center;
   padding: 34px 0 6px;
@@ -562,7 +568,6 @@ img {
   text-decoration: underline;
 }
 
-/* ---------- Branches grid ---------- */
 .branches-section {
   padding: 40px 0 90px;
 }
@@ -632,4 +637,314 @@ img {
 
 .branch-phone:hover {
   text-decoration: underline;
+}
+
+/* ============================================
+   GIVING PAGE — Dark Premium Design
+   ============================================ */
+
+.giving-hero {
+  background:
+    linear-gradient(rgba(8, 8, 16, 0.85), rgba(8, 8, 16, 0.9)),
+    url('assets/hero-church.jpg') center / cover no-repeat;
+  padding: 110px 0 90px;
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  text-align: center;
+}
+
+.giving-hero h1 {
+  font-size: clamp(2.1rem, 5vw, 3.2rem);
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.page-hero-sub {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.85);
+  letter-spacing: 0.5px;
+}
+
+/* Intro */
+.giving-intro {
+  padding: 70px 0 40px;
+  text-align: center;
+  background: #0f111a;
+}
+
+.giving-intro .section-title {
+  color: #f3f4f6;
+  margin-bottom: 24px;
+}
+
+.giving-intro .about-text {
+  color: #9ca3af;
+  max-width: 680px;
+  margin: 0 auto 36px;
+  line-height: 1.75;
+}
+
+.scripture {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 28px 36px;
+  background: linear-gradient(135deg, #1a1d2e, #151827);
+  border-left: 4px solid #818cf8;
+  border-radius: 0 14px 14px 0;
+  color: #e0e7ff;
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.scripture cite {
+  display: block;
+  margin-top: 14px;
+  font-style: normal;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.88rem;
+  color: #a5b4fc;
+  letter-spacing: 0.5px;
+}
+
+/* Ways to Give */
+.ways-to-give {
+  background: #0b0d14;
+  padding: 60px 0 90px;
+}
+
+.ways-to-give .section-title {
+  color: #f3f4f6;
+  margin-bottom: 48px;
+}
+
+.giving-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+}
+
+.giving-card {
+  background: linear-gradient(160deg, #161a27 0%, #12151f 100%);
+  border: 1px solid rgba(129, 140, 248, 0.18);
+  border-radius: 18px;
+  padding: 36px 30px 32px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.giving-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #4f46e5, #818cf8, #f59e0b);
+  opacity: 0.85;
+}
+
+.giving-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(129, 140, 248, 0.4);
+  box-shadow: 0 20px 50px rgba(79, 70, 229, 0.18);
+}
+
+.giving-card.highlight {
+  background: linear-gradient(160deg, #1e1b4b 0%, #161a27 100%);
+  border-color: rgba(245, 158, 11, 0.35);
+}
+
+.giving-card.highlight::before {
+  background: linear-gradient(90deg, #f59e0b, #fbbf24, #4f46e5);
+}
+
+.giving-icon {
+  font-size: 2.1rem;
+  margin-bottom: 18px;
+  display: inline-block;
+  filter: drop-shadow(0 4px 12px rgba(129, 140, 248, 0.3));
+}
+
+.giving-card h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.25rem;
+  color: #f3f4f6;
+  margin-bottom: 10px;
+  letter-spacing: 0.3px;
+}
+
+.giving-card > p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem;
+  color: #9ca3af;
+  margin-bottom: 24px;
+  line-height: 1.55;
+}
+
+/* Account Details */
+.account-details {
+  background: rgba(15, 17, 26, 0.7);
+  border-radius: 12px;
+  padding: 18px 16px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.84rem;
+}
+
+.detail-row:last-child {
+  margin-bottom: 0;
+}
+
+.detail-row .label {
+  color: #6b7280;
+  flex-shrink: 0;
+  min-width: 110px;
+}
+
+.detail-row .value {
+  color: #e5e7eb;
+  text-align: right;
+  word-break: break-word;
+}
+
+.account-number {
+  font-weight: 700;
+  color: #a5b4fc !important;
+  letter-spacing: 0.8px;
+  font-size: 1.05rem !important;
+}
+
+/* Buttons inside cards */
+.giving-card .btn-outline {
+  background: transparent;
+  color: #c7d2fe;
+  border: 1px solid rgba(129, 140, 248, 0.5);
+  width: 100%;
+  text-align: center;
+}
+
+.giving-card .btn-outline:hover {
+  background: rgba(79, 70, 229, 0.25);
+  color: #fff;
+  border-color: #818cf8;
+}
+
+.giving-card .btn-primary {
+  width: 100%;
+  text-align: center;
+  margin-top: 8px;
+}
+
+/* Lists */
+.giving-list {
+  list-style: none;
+  margin-bottom: 18px;
+}
+
+.giving-list li {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.88rem;
+  color: #d1d5db;
+  padding: 7px 0;
+  padding-left: 22px;
+  position: relative;
+}
+
+.giving-list li::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  color: #818cf8;
+  font-size: 0.75rem;
+}
+
+.giving-card .note {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.82rem;
+  color: #6b7280;
+  font-style: italic;
+  margin-top: 8px;
+}
+
+/* Categories */
+.giving-categories {
+  background: #0f111a;
+  padding: 80px 0 90px;
+}
+
+.giving-categories .section-title {
+  color: #f3f4f6;
+  margin-bottom: 48px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 22px;
+}
+
+.category-item {
+  background: linear-gradient(160deg, #161a27, #12151f);
+  border: 1px solid rgba(129, 140, 248, 0.12);
+  border-radius: 16px;
+  padding: 28px 18px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.category-item:hover {
+  transform: translateY(-6px);
+  border-color: rgba(129, 140, 248, 0.35);
+  box-shadow: 0 14px 35px rgba(79, 70, 229, 0.15);
+}
+
+.cat-icon {
+  font-size: 1.8rem;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.category-item h4 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  color: #e5e7eb;
+  margin-bottom: 6px;
+}
+
+.category-item p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.82rem;
+  color: #9ca3af;
+}
+
+/* Small responsive for giving page */
+@media (max-width: 640px) {
+  .detail-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .detail-row .value {
+    text-align: left;
+  }
+
+  .account-details {
+    padding: 16px 14px;
+  }
 }
