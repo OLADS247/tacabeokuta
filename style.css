@@ -175,10 +175,33 @@ img {
   align-items: center;
   justify-content: center;
   text-align: center;
-  background:
-    linear-gradient(rgba(10, 10, 18, 0.72), rgba(10, 10, 18, 0.78)),
-    url('assets/hero-church.jpg') center / cover no-repeat;
+  isolation: isolate;
+  background-image: url('assets/church-background.jpg');
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
   color: var(--white);
+  overflow: hidden;
+}
+
+/* Dark overlay keeps the heading and buttons readable over the photo. */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(8, 8, 16, 0.78) 0%,
+    rgba(8, 8, 16, 0.55) 50%,
+    rgba(8, 8, 16, 0.68) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 900px);
+  padding: 80px 0;
 }
 
 .hero-content h1 {
@@ -474,6 +497,19 @@ img {
 
 /* ---------- Responsive ---------- */
 @media (max-width: 768px) {
+  .hero {
+    min-height: 70vh;
+    background-position: center;
+  }
+
+  .hero-content {
+    padding: 64px 0;
+  }
+
+  .hero-content h1 span {
+    letter-spacing: 3px;
+  }
+
   .nav-toggle {
     display: flex;
   }
@@ -1455,5 +1491,21 @@ body {
 
   .account-details {
     padding: 16px 14px;
+  }
+}
+
+
+/* ---------- Accessibility ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
