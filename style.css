@@ -176,7 +176,7 @@ img {
   justify-content: center;
   text-align: center;
   isolation: isolate;
-  background-image: url('assets/church-background.jpg');
+  background-image: url('assets/church.jpg');
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -560,7 +560,7 @@ img {
 
 .page-hero {
   background: linear-gradient(rgba(10, 10, 18, 0.75), rgba(10, 10, 18, 0.8)),
-    url('assets/hero-church.jpg') center / cover no-repeat;
+    url('assets/church.jpg') center / cover no-repeat;
   color: var(--white);
   text-align: center;
   padding: 90px 0;
@@ -682,7 +682,7 @@ img {
 .giving-hero {
   background:
     linear-gradient(rgba(8, 8, 16, 0.85), rgba(8, 8, 16, 0.9)),
-    url('assets/hero-church.jpg') center / cover no-repeat;
+    url('assets/church.jpg') center / cover no-repeat;
   padding: 110px 0 90px;
   position: relative;
   overflow: hidden;

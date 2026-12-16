@@ -23,7 +23,7 @@
         <li><a href="https://www.youtube.com/@jeremiahokunlolababaireowuro">Sermon</a></li>
         <li><a href="branches.html">Branches</a></li>
         <li><a href="index.html#events">Event</a></li>
-        <li><a href="https://funminiyiphotography89.pixieset.com/zionthanksgiving/y">Gallery</a></li>
+        <li><a href="https://funminiyiphotography89.pixieset.com/zionthanksgiving/">Gallery</a></li>
         <li><a href="index.html#contact">Contact us</a></li>
         <li><a href="givings.html" class="active">Giving</a></li>
       </ul>
@@ -210,40 +210,15 @@
       </div>
       <div>
         <h4>Contact us</h4>
-        <p>Email: info@africanchurch.org</p>
-        <p>Phone: +234 800 000 0000</p>
+        <p>Email: <a href="mailto:godofsolution4all@yahoo.com">godofsolution4all@yahoo.com</a></p>
+        <p>Phone: <a href="tel:+2348032427124">08032427124</a></p>
+        <p>Phone: <a href="tel:+2348104692501">08104692501</a></p>
       </div>
     </div>
     <p class="copyright">© 2026 The African Church — Solution Camp. All rights reserved.</p>
   </footer>
 
-  <!-- Scripts -->
-  <script>
-    // Mobile menu toggle
-    const navToggle = document.getElementById('navToggle');
-    const navLinks = document.getElementById('navLinks');
-
-    if (navToggle) {
-      navToggle.addEventListener('click', () => {
-        navLinks.classList.toggle('open');
-      });
-    }
-
-    // Copy account number
-    document.querySelectorAll('.copy-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const number = btn.getAttribute('data-copy');
-        navigator.clipboard.writeText(number).then(() => {
-          const originalText = btn.textContent;
-          btn.textContent = 'Copied!';
-          btn.style.background = 'rgba(79, 70, 229, 0.35)';
-          setTimeout(() => {
-            btn.textContent = originalText;
-            btn.style.background = '';
-          }, 2000);
-        });
-      });
-    });
-  </script>
+  <!-- Shared site interactions -->
+  <script src="script.js"></script>
 </body>
 </html>
